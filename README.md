@@ -4,6 +4,18 @@
 **Sınıf:** Yazılım Mühendisliği öğrencisi, Fırat Üniversitesi<br>
 **Bağlantı:** [LinkedIn](https://www.linkedin.com/in/ebubekir-yilmaz-690745318/)
 
+## Final bölümü: TEKNOFEST 2026
+
+<img src="assets/bahis-kalkani.svg" width="100%" alt="Bahis Kalkanı: kırmızı montlu karakter, telefonu kumar makinesinin attığı fişlerden kalkanla koruyor. TEKNOFEST 2026 finalisti.">
+
+**Bahis Kalkanı** ile TEKNOFEST 2026 "Bağımlılıklarla Mücadelede Teknolojik Uygulamalar" yarışmasında **finale kaldık**. BetBlockers takımının proje lideriydim ve Android uygulamasını geliştirdim.
+
+Uygulama, sosyal medyadaki yasadışı bahis teşvikini telefonda tespit edip üstünü kapatır. Her şey cihazın içinde olur: veri kaydetmez, internete bağlanmaz.
+
+`Kotlin` `Android` `TensorFlow Lite`
+
+🔒 Kaynak kodu gizli. Proje hakkında konuşmak için [LinkedIn](https://www.linkedin.com/in/ebubekir-yilmaz-690745318/)'den yazabilirsin.
+
 ## Ana görevler
 
 <table>
@@ -69,14 +81,14 @@ Yedi klasik şifreleme ve kodlama yöntemini, tarihleri ve nasıl kırıldıklar
 
 ## Envanter
 
-<img src="assets/envanter.svg" width="72%" alt="Envanter: C#, JavaScript, Python, React, veritabanı, Docker, yapay zekâ, OpenCV, Java">
+<img src="assets/envanter.svg" width="72%" alt="Envanter: C#, JavaScript, Python, React, veritabanı, Docker, yapay zekâ, OpenCV, Java, Kotlin">
 
-C# ve .NET · JavaScript · Python · React ve Next.js · PostgreSQL · Docker · Claude API, Gemini API, Ollama · OpenCV · Java
+C# ve .NET · JavaScript · Python · React ve Next.js · PostgreSQL · Docker · Claude API, Gemini API, Ollama · OpenCV · Java · Kotlin ve Android
 
 ## Başarımlar
 
-<img src="assets/basarimlar.svg" width="100%" alt="Kanun koleksiyonu: 6.000+ madde. Test ustası: 74 test metodu. Botanikçi: çiçekleri %89 doğrulukla tanıma. Çok dilli: 20 dilde çeviri.">
+<img src="assets/basarimlar.svg" width="100%" alt="TEKNOFEST 2026 finalisti: proje lideri olarak finale kalma. Kanun koleksiyonu: 6.000+ madde. Test ustası: 74 test metodu. Botanikçi: çiçekleri %89 doğrulukla tanıma. Çok dilli: 20 dilde çeviri.">
 
 ---
 
-**In English:** I'm a software engineering student at Fırat University in Türkiye. Main quests: a gym management system in C#, a legal Q&A assistant over 6,000+ articles of Turkish law, and a [playable cipher museum](https://ebubekir23.github.io/cryptomuseum/).
+**In English:** I'm a software engineering student at Fırat University in Türkiye and a **TEKNOFEST 2026 finalist**: I led the team behind Bahis Kalkanı, an Android app that detects illegal betting promotion on social media entirely on the device (source code is private). Main quests: a gym management system in C#, a legal Q&A assistant over 6,000+ articles of Turkish law, and a [playable cipher museum](https://ebubekir23.github.io/cryptomuseum/).
