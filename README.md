@@ -4,15 +4,14 @@
 **Sınıf:** Yazılım Mühendisliği öğrencisi, Fırat Üniversitesi<br>
 **Bağlantı:** [LinkedIn](https://www.linkedin.com/in/ebubekir-yilmaz-690745318/)
 
-## Final bölümü: TEKNOFEST 2026
+## TEKNOFEST 2026
 
 <img src="assets/bahis-kalkani.svg" width="100%" alt="Bahis Kalkanı: kırmızı montlu karakter, telefonu kumar makinesinin attığı fişlerden kalkanla koruyor. TEKNOFEST 2026 finalisti.">
 
-**Bahis Kalkanı** ile TEKNOFEST 2026 "Bağımlılıklarla Mücadelede Teknolojik Uygulamalar" yarışmasında **finale kaldık**. BetBlockers takımının proje lideriydim ve Android uygulamasını geliştirdim.
+**Bahis Kalkanı** ile TEKNOFEST 2026 "Bağımlılıklarla Mücadelede Teknolojik Uygulamalar" yarışmasında **finale kaldık**. BetBlockers takımının proje lideriydim.
 
 Uygulama, sosyal medyadaki yasadışı bahis teşvikini telefonda tespit edip üstünü kapatır. Her şey cihazın içinde olur: veri kaydetmez, internete bağlanmaz.
 
-`Kotlin` `Android` `TensorFlow Lite`
 
 🔒 Kaynak kodu gizli. Proje hakkında konuşmak için [LinkedIn](https://www.linkedin.com/in/ebubekir-yilmaz-690745318/)'den yazabilirsin.
 
