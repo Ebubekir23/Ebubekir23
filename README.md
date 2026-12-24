@@ -54,6 +54,30 @@ Yedi klasik şifreleme ve kodlama yöntemini, tarihleri ve nasıl kırıldıklar
 
 </td>
 </tr>
+<tr>
+<td width="46%"><a href="https://github.com/Ahmetenesaltun/syntax-error-savunuculari"><img src="assets/akilli-tarim.svg" width="100%" alt="Bölüm 4, Akıllı Tarım: sensör toprak nemini ölçüyor, tarla sulanınca bitkiler büyüyor"></a></td>
+<td>
+
+**[Akıllı Tarım Yönetim Sistemi](https://github.com/Ahmetenesaltun/syntax-error-savunuculari)** · ekip projesi
+
+Toprak nemi, sıcaklık ve hava nemi verilerini toplayıp web panelinde gösterir. Ekipte modüllerin entegrasyonunu yaptım, güvenlik açıklarını kapattım, güvenlik testlerini yazdım ve arayüzü tasarladım.
+
+`Python` `Django` `TensorFlow`
+
+</td>
+</tr>
+<tr>
+<td width="46%"><a href="https://github.com/emirtanik/BTK-F-NANS-UYGULAMAS-"><img src="assets/finportfolio.svg" width="100%" alt="Bölüm 5, FinPortfolio: yatırım grafiği ve kilitli kasanın önünde piksel karakter"></a></td>
+<td>
+
+**[FinPortfolio](https://github.com/emirtanik/BTK-F-NANS-UYGULAMAS-)** · ekip projesi
+
+Altın, döviz ve kripto yatırımlarını takip eden, Gemini destekli portföy uygulaması. Güvenlik tarafına katkı verdim: erişim izinleri, şifre kuralları ve istek sınırları.
+
+`Java` `Spring Boot` `React` `Gemini API`
+
+</td>
+</tr>
 </table>
 
 <details>
